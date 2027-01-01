@@ -1,0 +1,12 @@
+# Stable source files on every platform.
+* text=auto eol=lf
+
+# Fixtures include intentional encodings and line endings: preserve exact bytes.
+/fec-rs/tests/fixtures/** -text
+/audit-fec/corpus/** -text
+
+# Binary assets.
+*.pdf -text
+*.ttf -text
+*.png -text
+*.zip -text

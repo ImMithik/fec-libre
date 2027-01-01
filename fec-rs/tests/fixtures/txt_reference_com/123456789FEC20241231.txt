@@ -1,0 +1,3 @@
+JournalCode|JournalLib|EcritureNum|EcritureDate|CompteNum|CompteLib|CompAuxNum|CompAuxLib|PieceRef|PieceDate|EcritureLib|Debit|Credit|EcritureLet|DateLet|ValidDate|Montantdevise|Idevise
+AC|Achats|1|20241231|401|Fournisseurs|||P001|20241231|Achat fictif|100,00|0|||20241231||
+AC|Achats|1|20241231|607|Achats|||P001|20241231|Achat fictif|0|100,00|||20241231||

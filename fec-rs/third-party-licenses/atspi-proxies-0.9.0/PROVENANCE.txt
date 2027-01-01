@@ -1,0 +1,10 @@
+https://raw.githubusercontent.com/odilia-app/atspi/HEAD/LICENSE-APACHE2.txt
+https://raw.githubusercontent.com/odilia-app/atspi/HEAD/LICENSE-MIT.txt
+https://raw.githubusercontent.com/odilia-app/atspi/HEAD/atspi-common/LICENSE-APACHE2.txt
+https://raw.githubusercontent.com/odilia-app/atspi/HEAD/atspi-common/LICENSE-MIT.txt
+https://raw.githubusercontent.com/odilia-app/atspi/HEAD/atspi-connection/LICENSE-APACHE2.txt
+https://raw.githubusercontent.com/odilia-app/atspi/HEAD/atspi-connection/LICENSE-MIT.txt
+https://raw.githubusercontent.com/odilia-app/atspi/HEAD/atspi-proxies/LICENSE-APACHE2.txt
+https://raw.githubusercontent.com/odilia-app/atspi/HEAD/atspi-proxies/LICENSE-MIT.txt
+https://raw.githubusercontent.com/odilia-app/atspi/HEAD/atspi/LICENSE-APACHE2.txt
+https://raw.githubusercontent.com/odilia-app/atspi/HEAD/atspi/LICENSE-MIT.txt

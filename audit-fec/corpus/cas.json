@@ -1,0 +1,428 @@
+[
+  {
+    "id": "txt_reference",
+    "controles": [
+      "F07",
+      "F39"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_reference/123456789FEC20241231.txt",
+    "attendu_cible": "Référence BIC sans anomalie attendue",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_tab",
+    "controles": [
+      "F02"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_tab/123456789FEC20241231.txt",
+    "attendu_cible": "Même résultat que référence",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_crlf",
+    "controles": [
+      "F03"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_crlf/123456789FEC20241231.txt",
+    "attendu_cible": "Même résultat que référence",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_cr",
+    "controles": [
+      "F03"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_cr/123456789FEC20241231.txt",
+    "attendu_cible": "Même résultat que référence",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_bom",
+    "controles": [
+      "F04"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_bom/123456789FEC20241231.txt",
+    "attendu_cible": "Même résultat que référence",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_vide",
+    "controles": [
+      "F12"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_vide/123456789FEC20241231.txt",
+    "attendu_cible": "E fichier vide ou arrêt en détection initiale ; caractériser le parcours complet",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_entete_seule",
+    "controles": [
+      "F12"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_entete_seule/123456789FEC20241231.txt",
+    "attendu_cible": "E fichier sans données",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_point_decimal",
+    "controles": [
+      "F20"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_point_decimal/123456789FEC20241231.txt",
+    "attendu_cible": "E format numérique",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_milliers",
+    "controles": [
+      "F21"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_milliers/123456789FEC20241231.txt",
+    "attendu_cible": "E séparateur de milliers",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_nombre_invalide",
+    "controles": [
+      "F22"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_nombre_invalide/123456789FEC20241231.txt",
+    "attendu_cible": "E format numérique",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_date_impossible",
+    "controles": [
+      "F25"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_date_impossible/123456789FEC20241231.txt",
+    "attendu_cible": "Pas de E calendaire dans la branche texte historique ; erreur proposée en Rust",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_mois_zero",
+    "controles": [
+      "F25"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_mois_zero/123456789FEC20241231.txt",
+    "attendu_cible": "Pas de E calendaire dans la branche texte historique ; erreur proposée en Rust",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_mois_13",
+    "controles": [
+      "F25"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_mois_13/123456789FEC20241231.txt",
+    "attendu_cible": "E date calendaire",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_annee_2100",
+    "controles": [
+      "F26"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_annee_2100/123456789FEC20241231.txt",
+    "attendu_cible": "A année hors période",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_compte_court",
+    "controles": [
+      "F18"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_compte_court/123456789FEC20241231.txt",
+    "attendu_cible": "A numéro de compte",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_double_montant",
+    "controles": [
+      "F27"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_double_montant/123456789FEC20241231.txt",
+    "attendu_cible": "A deux côtés renseignés",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_montants_nuls",
+    "controles": [
+      "F27"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_montants_nuls/123456789FEC20241231.txt",
+    "attendu_cible": "A deux côtés nuls",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_desequilibre",
+    "controles": [
+      "F29"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_desequilibre/123456789FEC20241231.txt",
+    "attendu_cible": "Pas de diagnostic dédié équilibre global",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_valeur_requise_vide",
+    "controles": [
+      "F16"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_valeur_requise_vide/123456789FEC20241231.txt",
+    "attendu_cible": "E EcritureNum vide",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_validdate_vide",
+    "controles": [
+      "F17"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_validdate_vide/123456789FEC20241231.txt",
+    "attendu_cible": "V ValidDate vide",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_ligne_courte",
+    "controles": [
+      "F14"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_ligne_courte/123456789FEC20241231.txt",
+    "attendu_cible": "E nombre de colonnes",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_colonne_absente",
+    "controles": [
+      "F08"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_colonne_absente/123456789FEC20241231.txt",
+    "attendu_cible": "O EcritureNum absent",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_colonne_optionnelle_absente",
+    "controles": [
+      "F09"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_colonne_optionnelle_absente/123456789FEC20241231.txt",
+    "attendu_cible": "Bilan incomplet depuis 2013 même si pas de O",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_permutation",
+    "controles": [
+      "F05",
+      "F43"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_permutation/123456789FEC20241231.txt",
+    "attendu_cible": "Mapping par nom ; absence de contrôle strict de position",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_doublon_entete",
+    "controles": [
+      "F11"
+    ],
+    "profil": "BIC",
+    "fichier": "corpus/txt_doublon_entete/123456789FEC20241231.txt",
+    "attendu_cible": "Comportement historique à mesurer ; rejet systématique proposé",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_reference_com",
+    "controles": [
+      "F07"
+    ],
+    "profil": "COM",
+    "fichier": "corpus/txt_reference_com/123456789FEC20241231.txt",
+    "attendu_cible": "Référence profil COM",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_reference_bat",
+    "controles": [
+      "F07"
+    ],
+    "profil": "BAT",
+    "fichier": "corpus/txt_reference_bat/123456789FEC20241231.txt",
+    "attendu_cible": "Référence profil BAT",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "txt_reference_bnct",
+    "controles": [
+      "F07"
+    ],
+    "profil": "BNCT",
+    "fichier": "corpus/txt_reference_bnct/123456789FEC20241231.txt",
+    "attendu_cible": "Référence profil BNCT",
+    "statut": "Prévu ; application Perl/Rust non exécutée"
+  },
+  {
+    "id": "xml_formatA47A-I-VII-1_valide",
+    "controles": [
+      "F31",
+      "F32",
+      "F33"
+    ],
+    "fichier": "corpus/xml_formatA47A-I-VII-1_valide.xml",
+    "schema": "xsd/formatA47A-I-VII-1.xsd",
+    "attendu_cible": "XSD valide",
+    "statut": "XSD vérifié ; conversion Perl et moteur Rust non exécutés"
+  },
+  {
+    "id": "xml_formatA47A-I-VII-1_une_ligne",
+    "controles": [
+      "F31",
+      "F32",
+      "F33"
+    ],
+    "fichier": "corpus/xml_formatA47A-I-VII-1_une_ligne.xml",
+    "schema": "xsd/formatA47A-I-VII-1.xsd",
+    "attendu_cible": "XSD invalide",
+    "statut": "XSD vérifié ; conversion Perl et moteur Rust non exécutés"
+  },
+  {
+    "id": "xml_formatA47A-I-VII-1_date_impossible",
+    "controles": [
+      "F31",
+      "F32",
+      "F33"
+    ],
+    "fichier": "corpus/xml_formatA47A-I-VII-1_date_impossible.xml",
+    "schema": "xsd/formatA47A-I-VII-1.xsd",
+    "attendu_cible": "XSD invalide",
+    "statut": "XSD vérifié ; conversion Perl et moteur Rust non exécutés"
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-3_valide",
+    "controles": [
+      "F31",
+      "F32",
+      "F33"
+    ],
+    "fichier": "corpus/xml_formatA47A-I-VIII-3_valide.xml",
+    "schema": "xsd/formatA47A-I-VIII-3.xsd",
+    "attendu_cible": "XSD valide",
+    "statut": "XSD vérifié ; conversion Perl et moteur Rust non exécutés"
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-3_une_ligne",
+    "controles": [
+      "F31",
+      "F32",
+      "F33"
+    ],
+    "fichier": "corpus/xml_formatA47A-I-VIII-3_une_ligne.xml",
+    "schema": "xsd/formatA47A-I-VIII-3.xsd",
+    "attendu_cible": "XSD invalide",
+    "statut": "XSD vérifié ; conversion Perl et moteur Rust non exécutés"
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-3_date_impossible",
+    "controles": [
+      "F31",
+      "F32",
+      "F33"
+    ],
+    "fichier": "corpus/xml_formatA47A-I-VIII-3_date_impossible.xml",
+    "schema": "xsd/formatA47A-I-VIII-3.xsd",
+    "attendu_cible": "XSD invalide",
+    "statut": "XSD vérifié ; conversion Perl et moteur Rust non exécutés"
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-5_valide",
+    "controles": [
+      "F31",
+      "F32",
+      "F33"
+    ],
+    "fichier": "corpus/xml_formatA47A-I-VIII-5_valide.xml",
+    "schema": "xsd/formatA47A-I-VIII-5.xsd",
+    "attendu_cible": "XSD valide",
+    "statut": "XSD vérifié ; conversion Perl et moteur Rust non exécutés"
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-5_une_ligne",
+    "controles": [
+      "F31",
+      "F32",
+      "F33"
+    ],
+    "fichier": "corpus/xml_formatA47A-I-VIII-5_une_ligne.xml",
+    "schema": "xsd/formatA47A-I-VIII-5.xsd",
+    "attendu_cible": "XSD invalide",
+    "statut": "XSD vérifié ; conversion Perl et moteur Rust non exécutés"
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-5_date_impossible",
+    "controles": [
+      "F31",
+      "F32",
+      "F33"
+    ],
+    "fichier": "corpus/xml_formatA47A-I-VIII-5_date_impossible.xml",
+    "schema": "xsd/formatA47A-I-VIII-5.xsd",
+    "attendu_cible": "XSD invalide",
+    "statut": "XSD vérifié ; conversion Perl et moteur Rust non exécutés"
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-7_valide",
+    "controles": [
+      "F31",
+      "F32",
+      "F33"
+    ],
+    "fichier": "corpus/xml_formatA47A-I-VIII-7_valide.xml",
+    "schema": "xsd/formatA47A-I-VIII-7.xsd",
+    "attendu_cible": "XSD valide",
+    "statut": "XSD vérifié ; conversion Perl et moteur Rust non exécutés"
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-7_une_ligne",
+    "controles": [
+      "F31",
+      "F32",
+      "F33"
+    ],
+    "fichier": "corpus/xml_formatA47A-I-VIII-7_une_ligne.xml",
+    "schema": "xsd/formatA47A-I-VIII-7.xsd",
+    "attendu_cible": "XSD invalide",
+    "statut": "XSD vérifié ; conversion Perl et moteur Rust non exécutés"
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-7_date_impossible",
+    "controles": [
+      "F31",
+      "F32",
+      "F33"
+    ],
+    "fichier": "corpus/xml_formatA47A-I-VIII-7_date_impossible.xml",
+    "schema": "xsd/formatA47A-I-VIII-7.xsd",
+    "attendu_cible": "XSD invalide",
+    "statut": "XSD vérifié ; conversion Perl et moteur Rust non exécutés"
+  }
+]

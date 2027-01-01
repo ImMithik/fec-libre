@@ -1,0 +1,74 @@
+[
+  {
+    "id": "xml_formatA47A-I-VII-1_valide",
+    "attendu_valide_xsd": true,
+    "observe_valide_xsd": true,
+    "code_sortie": 0
+  },
+  {
+    "id": "xml_formatA47A-I-VII-1_une_ligne",
+    "attendu_valide_xsd": false,
+    "observe_valide_xsd": false,
+    "code_sortie": 3
+  },
+  {
+    "id": "xml_formatA47A-I-VII-1_date_impossible",
+    "attendu_valide_xsd": false,
+    "observe_valide_xsd": false,
+    "code_sortie": 3
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-3_valide",
+    "attendu_valide_xsd": true,
+    "observe_valide_xsd": true,
+    "code_sortie": 0
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-3_une_ligne",
+    "attendu_valide_xsd": false,
+    "observe_valide_xsd": false,
+    "code_sortie": 3
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-3_date_impossible",
+    "attendu_valide_xsd": false,
+    "observe_valide_xsd": false,
+    "code_sortie": 3
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-5_valide",
+    "attendu_valide_xsd": true,
+    "observe_valide_xsd": true,
+    "code_sortie": 0
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-5_une_ligne",
+    "attendu_valide_xsd": false,
+    "observe_valide_xsd": false,
+    "code_sortie": 3
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-5_date_impossible",
+    "attendu_valide_xsd": false,
+    "observe_valide_xsd": false,
+    "code_sortie": 3
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-7_valide",
+    "attendu_valide_xsd": true,
+    "observe_valide_xsd": true,
+    "code_sortie": 0
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-7_une_ligne",
+    "attendu_valide_xsd": false,
+    "observe_valide_xsd": false,
+    "code_sortie": 3
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-7_date_impossible",
+    "attendu_valide_xsd": false,
+    "observe_valide_xsd": false,
+    "code_sortie": 3
+  }
+]

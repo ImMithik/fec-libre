@@ -1,0 +1,2 @@
+https://raw.githubusercontent.com/jni-rs/jni-sys/HEAD/LICENSE-MIT
+https://raw.githubusercontent.com/jni-rs/jni-sys/HEAD/LICENSE-APACHE

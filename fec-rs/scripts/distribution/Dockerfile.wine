@@ -1,0 +1,7 @@
+FROM debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    wine64 python3 xvfb xauth dbus-x11 libgl1-mesa-dri libgl1 libegl1 \
+    libxkbcommon0 libxkbcommon-x11-0 libxcursor1 libxi6 libxrandr2 libwayland-client0 \
+    && rm -rf /var/lib/apt/lists/*
+ENV WINEDEBUG=-all WINEARCH=win64 WINEDLLOVERRIDES="mscoree,mshtml="
+WORKDIR /work

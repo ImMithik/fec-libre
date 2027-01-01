@@ -1,0 +1,4 @@
+Package: dispatch-0.2.0
+Declared license: MIT
+Repository: http://github.com/SSheldon/rust-dispatch
+The registry package contains no separate license file. See its authors and source notices.

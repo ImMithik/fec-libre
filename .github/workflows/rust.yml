@@ -1,0 +1,53 @@
+name: Rust checks
+on:
+  push:
+    paths: ['fec-rs/**', '.github/workflows/rust.yml']
+  pull_request:
+    paths: ['fec-rs/**', '.github/workflows/rust.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: fec-rs
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned toolchain
+        run: rustup toolchain install 1.101.0 --profile minimal --component rustfmt --component clippy
+      - name: Linux desktop dependencies
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libxkbcommon-dev libwayland-dev libgl1-mesa-dev libxml2-utils
+      - run: cargo fmt --check
+      - run: cargo clippy --locked --features desktop --all-targets -- -D warnings
+      - run: cargo test --locked --features desktop
+      - run: cargo build --locked --release --features desktop
+      - name: Compare XML validation against libxml2
+        if: runner.os == 'Linux'
+        run: |
+          cargo build --locked
+          python3 scripts/check_xml_xsd.py
+      - name: Package Mac app
+        if: runner.os == 'macOS'
+        run: python3 scripts/package_macos.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fec-libre-${{ matrix.os }}
+          path: |
+            fec-rs/target/release/fec-libre
+            fec-rs/target/release/fec-libre.exe
+            fec-rs/target/release/fec-libre-gui
+            fec-rs/target/release/fec-libre-gui.exe
+            fec-rs/LICENSE
+            fec-rs/LICENSE.fr.txt
+            fec-rs/NOTICE
+            fec-rs/assets/fonts/OFL.txt
+            fec-rs/third-party-licenses/
+            dist/FEC Libre.app/

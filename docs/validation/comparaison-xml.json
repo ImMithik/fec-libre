@@ -1,0 +1,1546 @@
+[
+  {
+    "id": "BIC_reference",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "f5d45e52887c27a43bc4d27abf44666066ae545b5c520187c9224c6d0fe21633",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_JournalCode_vide",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "ae706afce5e9c0a460b8a9440b6529fd1d66090aff264ed36102b2fae0169319",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 24,
+      "V": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_JournalLib_vide",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "4f4c32e87ed428c32792c16a14e29ae8cd66ba0f66781e3a241f6e504e44001c",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 24,
+      "V": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_EcritureNum_vide",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "e14efe76e7f36dbdc13744c63f833d27ad24f52fa4509341051b196a3a74d2e2",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 25
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_EcritureLib_vide",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "2ba6f93b4e383ef58216d0e22a22a4ee711bb685f293842dea0be0c180e18760",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 25
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_PieceRef_vide",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "231abffc88544a1d73147f6ade10836af2aaeb37912add37ceeaf349b9725d21",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 24,
+      "V": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_CompteLib_vide",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "a772074de67b178b95bf70846992622e959d63af0b9bc6abec31074c3adf85a9",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 2,
+      "I": 25
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_PieceRef_espaces",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "5cdcfcda28d34c47156587c35a6ab338ceb214de862e0fde437239e6d3242b13",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 24,
+      "V": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_PieceRef_cdata",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "c2bb3d463e122c7be1e23adba9c2cf35edb69375ba6882023bee511a361d76e9",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 24,
+      "V": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_optionnels_vides",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "573158467d4e9d587876e89a49c25fe462549c8ef2487d1305ed2c1c81ef11d6",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_devise_texte",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "a5a7491627cb67733d6041919d9febedc054f1585b2c020d9dacadc2e7c81568",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "AMOUNT_INVALID": 2
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 25,
+      "X": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_devise_infini",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "265b08539f20177163c7f28425b6d5ac1c7daa7e754e841a11615027f7ce06a5",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "AMOUNT_INVALID": 2
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 25,
+      "X": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_devise_decimal",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "79c680436ffeee0ac42efdd06bbad4a5b7b49a6c789fec318fba4ca462c9e8d0",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_devise_exposant",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "a6210e67a21083e8a9895a99b9e32a2f1d74489ae02fec28d951d72b496cc336",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24,
+      "X": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_devise_virgule",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "547516fb4b6488ff2bf4cdbcc5149fa65d3999112c2dce714f4292bcc107fa00",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_montants_nuls",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "79fdcf5aeb8eb9e04abf8b54362b9d9db8535ec79399f35b00d07c3f9b036270",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {
+      "DEBIT_CREDIT": 2
+    },
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "A": 2,
+      "I": 24
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_montant_sens",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "97cfcf3d36907368e6ab7ce1f289f856cf0a2cbe818ffab827bcf240580fa139",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_montant_exposant",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "80bd7a013332c7df53d815a22e50ea385fcb1cce7552756cc7bc428c012b87a3",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24,
+      "X": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_montant_infini",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "89022a27bba43451c0f88cf95d0910bbf9bb05070ea4eec51abe6774e559bd92",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_NON_FINITE": 2
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 25,
+      "X": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_date_impossible",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "ef26f72a09d060dc77250f4dedf7a72b811e839001135396ce9dcaf74d950ef0",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_SCHEMA": 4
+    },
+    "historical_verdict": "rejected_by_xsd",
+    "historical_counts": {},
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_date_vide",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "f711f86342b29041d526857a4869f2de66b4201263b5ef43638a2a039b084248",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_SCHEMA": 1
+    },
+    "historical_verdict": "rejected_by_xsd",
+    "historical_counts": {},
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_compte_prefixe",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "fe9151abd04832f763d007e9b5c548ffd298ca814b44bb29fff8a06a68ce9b77",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_SCHEMA": 1
+    },
+    "historical_verdict": "rejected_by_xsd",
+    "historical_counts": {},
+    "same_verdict": true
+  },
+  {
+    "id": "BIC_desequilibre",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "8f5659548ffa94004b1dbb8b4509298a28619548bd1403e224bc8eca1be727af",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "ENTRY_UNBALANCED": 1
+    },
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24
+    },
+    "same_verdict": false
+  },
+  {
+    "id": "BIC_validation_anterieure",
+    "profile": "BIC",
+    "schema": "formatA47A-I-VII-1.xsd",
+    "input_sha256": "d8d9096f0b2b427b0a2100b29d9a777bfcf6bab5cf62ab014757ece9f352dbfc",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {
+      "VALIDATION_BEFORE_ENTRY": 2
+    },
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_reference",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "76c6b4897a6e217e749713502320b8b816e99a6772f1cdd73d7b319cea954640",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_JournalCode_vide",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "4d589e927429c55d8aaf30de26e8acf30510a50eeb6b19740e2b704697853909",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 24,
+      "V": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_JournalLib_vide",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "52268a9db1c973b402e9b0f73378875856a251c039294d5081517e4102c67e74",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 24,
+      "V": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_EcritureNum_vide",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "d22b3b2f98bd7a7ed53792914308100eb6f06c28b60b58c60f863cbe24c7023f",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 25
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_EcritureLib_vide",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "c8ddbfeccf02276d200d777613be8502429701198d2fd418b83fbde4bc01b7da",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 25
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_PieceRef_vide",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "10aa4a0d5890bf9d7b11b50a1a1342fd45d8f2462db5e30ab8d3c7c81dc934f1",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 24,
+      "V": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_CompteLib_vide",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "dfa16849bd21de579245b0d509d18a5d75c59ceb1d5a25abdddccd05a602a211",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 2,
+      "I": 25
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_PieceRef_espaces",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "e7529eec3847b0b5270f2573497312b8c3c57fbd1ad3d17c26e00830d408ab2b",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 24,
+      "V": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_PieceRef_cdata",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "e500695a4010f28348842fe1e834de4d0d86fd11631cd9c0a232c89d6cd6f566",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 24,
+      "V": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_optionnels_vides",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "bcc405292f63ccc2585a8b4baf133935b077aa925752d3eb558854356c27b3ca",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_devise_texte",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "2c467032d7753790e925ef1e2d1765568364cb2ca1dacb2b78afc5e053d09ef5",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "AMOUNT_INVALID": 2
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 25,
+      "X": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_devise_infini",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "d120ec959b76938b566067c204bc7c12db31ddd0c79e8646e87fb66922e73c38",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "AMOUNT_INVALID": 2
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 25,
+      "X": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_devise_decimal",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "2fc7e2de3a991d637763dd4b9bc21fb8c04702293de626823c5d1865cdcf0be0",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_devise_exposant",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "311b583050bfb4cb80e61334941e9df042eb961365aaf5a6f7e11354a9f8edb6",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24,
+      "X": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_devise_virgule",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "766dbe5e351bbb827403d85072877c08bcb74a665ab6747c9627b507764d75d9",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_montants_nuls",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "a73a04f0bb880484d5351b468e1aac5beb806e6753cf508aec5d3b9d5fbe34ba",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {
+      "DEBIT_CREDIT": 2
+    },
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "A": 2,
+      "I": 24
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_montant_sens",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "876881a2930890c5e4ca274a9e75575b5bc149b0f0ac89a02bf36c687e47fcb7",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_montant_exposant",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "b3d74f54d6178b73f910558013c86299a5682e38af6a45bf5f8b5f5b4e0102d5",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24,
+      "X": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_montant_infini",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "19f20f2b01487d943e3730d4a88f51a958a5bec0ed9347e9b6692ffcf96ccc0b",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_NON_FINITE": 2
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 25,
+      "X": 2
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "COM_date_impossible",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "47a77f8a14e4210cbe3032e569b9d880b28d2e26f7b198c0432636d5b3195b18",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_SCHEMA": 4
+    },
+    "historical_verdict": "rejected_by_xsd",
+    "historical_counts": {},
+    "same_verdict": true
+  },
+  {
+    "id": "COM_date_vide",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "aba62e1229e389ac81c119114d0350bcddaf4535665b73c8ef1f2be722a91d61",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_SCHEMA": 1
+    },
+    "historical_verdict": "rejected_by_xsd",
+    "historical_counts": {},
+    "same_verdict": true
+  },
+  {
+    "id": "COM_compte_prefixe",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "a6d568dc545e195ec067fbb6a43060918cd63edf60195fb206aa21dfbcaf69db",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_SCHEMA": 1
+    },
+    "historical_verdict": "rejected_by_xsd",
+    "historical_counts": {},
+    "same_verdict": true
+  },
+  {
+    "id": "COM_desequilibre",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "b0390acf8bc94d34e41116860dbdf031f1d986e6fba626036c88f4b5ec990e52",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "ENTRY_UNBALANCED": 1
+    },
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24
+    },
+    "same_verdict": false
+  },
+  {
+    "id": "COM_validation_anterieure",
+    "profile": "COM",
+    "schema": "formatA47A-I-VIII-3.xsd",
+    "input_sha256": "46fc761cfe06e01cc4a7365795d51f607511fa84ef3da7b76f0bb3efe4ce8620",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {
+      "VALIDATION_BEFORE_ENTRY": 2
+    },
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 24
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_reference",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "3cb3eced24002f3ddf36d511a1e1c5eb5dc70baf2daebebbdac7f0c2a08f221b",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 27,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_JournalCode_vide",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "17f074af0d17dceaf961ed70d65ce3afdc713b81753e5cb452d57c52605384e4",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 27,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_JournalLib_vide",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "1bf3f126fce58856e145e7ac946057c156d05477e86a50df0081e40e756e6475",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 27,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_EcritureNum_vide",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "1745159e25282c802379159e49cc3e1377c6f91ae812bdafa57c56f03d9880b7",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 28,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_EcritureLib_vide",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "f874b43caf9163ae80c6a31f06a91b9bb1fd6e34d1282f3c64902fd7b7efb430",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 28,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_PieceRef_vide",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "503a0e7f7f1bb6f6de740e1ee59e6cca1b0ab74f6c0e204d46659900e551a880",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 27,
+      "V": 2,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_CompteLib_vide",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "c5fc305625bda01c0a2993ba5e34c098fd61db60dc6a8be6b24390992941f5a9",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 2,
+      "I": 28,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_PieceRef_espaces",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "5d4f952aa22b6661d6f5018cf1243b4106c0d3dafd98d6a51f1e0a65a285054d",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 27,
+      "V": 2,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_PieceRef_cdata",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "677a004ca1b9b3f8af12b4580055b25770642181d25a388d759839008a10a7af",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 27,
+      "V": 2,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_optionnels_vides",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "3e3727a24f6c88cb0008f9b9128585e38034afc2ef6a60ece6d066fd2ddd6632",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 27,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_devise_texte",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "7cb746859cca0638d07d3262e3c5b09e4ad5369bed783c3662852bc146fdf3c1",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "AMOUNT_INVALID": 2
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 28,
+      "X": 3
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_devise_infini",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "797a64dc642ac20c5b8ba72842c2ed7dfb348e4fd25b999d8925b07f22459d2e",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "AMOUNT_INVALID": 2
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 28,
+      "X": 3
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_devise_decimal",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "11afcecd6422c1cbb67ac9f18add86a7cc14fc801f42ab7019d894bd72d9cb26",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 27,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_devise_exposant",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "432732bf6a61d5c7c116493040da69c1974a4259ce5dd7d34cf13bb8e91b0dad",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 27,
+      "X": 3
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_devise_virgule",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "f7816bab3e8760277e60fffb16aed54b692703ba4051ac9c0d4e930fec86058e",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 27,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_montants_nuls",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "154ab4a353be799ae2fafd09f48229ad9c2bd7bdb79c3da8b8d63c75ed333cbe",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {
+      "DEBIT_CREDIT": 2
+    },
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "A": 2,
+      "I": 27,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_montant_sens",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "68036b775a4bfb7f4c4c28c0d6e51cb418cd69091069fc0436c48d5d45b493a8",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 27,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_montant_exposant",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "be38befe2c0d3ec93adfad7ea03dcfb128f4d0991f093f640aaff9fb80edceaa",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 27,
+      "X": 3
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_montant_infini",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "ae1b7ccf9b1dab4bd30cb07a69f21e6c53aa0adba0cad15bdab5c992c679adfb",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_NON_FINITE": 2
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 28,
+      "X": 3
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_date_impossible",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "907b861f6fbe09e2cdb6fd341bbc61475336c1cf8e108737d7adda8c7ac7fe42",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_SCHEMA": 5
+    },
+    "historical_verdict": "rejected_by_xsd",
+    "historical_counts": {},
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_date_vide",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "ef73a772235977349ac1354571c4a11e811dbda870a0d8cb134ed3e039e94e3c",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_SCHEMA": 1
+    },
+    "historical_verdict": "rejected_by_xsd",
+    "historical_counts": {},
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_compte_prefixe",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "2317746ebeab9f7c5c3140b0e86cdfa47a4e9fdd1535fca0f28a6238395094ee",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_SCHEMA": 1
+    },
+    "historical_verdict": "rejected_by_xsd",
+    "historical_counts": {},
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_desequilibre",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "842cd640698476861551e5a6b7f59c36d9eaa2ead29e075909f6d81591022f5c",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {
+      "ENTRY_UNBALANCED": 1
+    },
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 27,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BAT_validation_anterieure",
+    "profile": "BAT",
+    "schema": "formatA47A-I-VIII-5.xsd",
+    "input_sha256": "4665aed63cf6d1b1bfc8603a42e4d0772aba381afff146e904874429eef6d0fd",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {
+      "VALIDATION_BEFORE_ENTRY": 2
+    },
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 27,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_reference",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "6156c3250f92704c55bb815303c684767527b62e16ff05d636f0cff3a6f2f9c2",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 28,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_JournalCode_vide",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "da7535ec01f686fe5ae5727432406c347f9a2eef33aca32bdec252466a5be4c4",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 28,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_JournalLib_vide",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "cdd8ee401ac48e2032acb824060ae12234f8e210dc3957d1f92a453d515f6a35",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 28,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_EcritureNum_vide",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "6d8f90a821f74da9c1b87bd2f85cb48e727e640b06cebe8f104d1a3d262e197b",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 29,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_EcritureLib_vide",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "23dd17dfd571cdb36ee8ed4bb6c38a271b203e9d2757b8549a79c92b302293d4",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 29,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_PieceRef_vide",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "e017a18682cd960b526b15c75503018449cec4ac578264b414c4e0cebe4d72c2",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 28,
+      "V": 2,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_CompteLib_vide",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "519a6d7ff2ac095c4d893311e0184580c9a55237d9fc404a2b092e8b64f5a41f",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 2,
+      "I": 29,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_PieceRef_espaces",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "5229a3cde6aac30cd79effa31c3ddaf7bffc8e4b906daaf8835bc27ce212aa23",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 28,
+      "V": 2,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_PieceRef_cdata",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "0782b9e8e05de13a2ad4e993f88ec6132cb6476c675fe9c9377d86e717c90495",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "VALUE_REQUIRED": 1
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "I": 28,
+      "V": 2,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_optionnels_vides",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "89ec43e131d306c08f0454383d682e66491c3440d05db9749d0208dd35117ed6",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 28,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_devise_texte",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "8b7a2fd7bf6d5f1081f2648388252296712f0a6b351756e511b6a80b5bd10e89",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "AMOUNT_INVALID": 2
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 29,
+      "X": 3
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_devise_infini",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "cd982fd5beec0f9f43c255404bfd22e57addae3584619e9d79fb0ee8b75eeb67",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "AMOUNT_INVALID": 2
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 29,
+      "X": 3
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_devise_decimal",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "2769626f66eb2b3f1964461562071c06f8d6b4ea5fb1803c3e5db6ac3c3c2be0",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 28,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_devise_exposant",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "bd99d99710ad2fd50493e2d4385c28a40c7062c8065d54fdb19dd7f1c06e4050",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 28,
+      "X": 3
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_devise_virgule",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "29eaa6a9c12967c64c5767179b7d6c2303a6ced1fae47f7c3e74ca8a51c772e9",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 28,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_montants_nuls",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "a424b10717de9724f94753970fcf18e3f36b063eac080c18fb0ffeed0731f962",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {
+      "DEBIT_CREDIT": 2
+    },
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "A": 2,
+      "I": 28,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_montant_sens",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "e543dc3155306d49dd0623f3016cf04d38282a3857f976ff8c955551c3bd325d",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 28,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_montant_exposant",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "0f37bcf5bc678fc816bfd72aa7874e52b14929a9a664b65dc56d9eae162fa2bd",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {},
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 28,
+      "X": 3
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_montant_infini",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "941a0a179dc1cf7ffa3d81c4de878ae7b349d703f18de92c0a02183cdc3fa8d1",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_NON_FINITE": 2
+    },
+    "historical_verdict": "rejected",
+    "historical_counts": {
+      "E": 3,
+      "I": 29,
+      "X": 3
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_date_impossible",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "568634b4e8fec7e2d48e22580302eaedb19957efbaa231f24d04372b9201af77",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_SCHEMA": 5
+    },
+    "historical_verdict": "rejected_by_xsd",
+    "historical_counts": {},
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_date_vide",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "a95f3f469b84bf93aecc0771b125cadfd31c91e769fa365779b397ace644fc98",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_SCHEMA": 1
+    },
+    "historical_verdict": "rejected_by_xsd",
+    "historical_counts": {},
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_compte_prefixe",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "2f9209c8b79075f452457901e78a2a12ca64000480d19614a8877bdf90801cc9",
+    "rust_exit": 1,
+    "rust_status": "errors_detected",
+    "rust_codes": {
+      "XML_SCHEMA": 1
+    },
+    "historical_verdict": "rejected_by_xsd",
+    "historical_counts": {},
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_desequilibre",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "eb44b1744cf663b13043c306393955c7456897febd7e9ed4044b6ba549be1184",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {
+      "ENTRY_UNBALANCED": 1
+    },
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 28,
+      "X": 1
+    },
+    "same_verdict": true
+  },
+  {
+    "id": "BNCT_validation_anterieure",
+    "profile": "BNCT",
+    "schema": "formatA47A-I-VIII-7.xsd",
+    "input_sha256": "495bee748f1c79fc9b1508b4f9451b589193ab6f75deb75ebd5a379576974ab2",
+    "rust_exit": 0,
+    "rust_status": "no_errors_detected",
+    "rust_codes": {
+      "VALIDATION_BEFORE_ENTRY": 2
+    },
+    "historical_verdict": "accepted",
+    "historical_counts": {
+      "I": 28,
+      "X": 1
+    },
+    "same_verdict": true
+  }
+]

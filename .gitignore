@@ -1,0 +1,14 @@
+# Local builds and evidence containing host-specific paths
+.DS_Store
+**/__pycache__/
+*.pyc
+/fec-rs/target/
+/dist/
+/tmp/
+/output/
+/upstream-test-compta-demat/
+/audit-fec/sources-completes.bundle
+/audit-fec/comparaison-xml-0.4.1/
+.env
+.env.*
+!.env.example

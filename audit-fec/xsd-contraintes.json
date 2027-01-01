@@ -1,0 +1,2252 @@
+{
+  "formatA47A-I-VII-1.xsd": {
+    "noeud": "schema",
+    "attributs": {},
+    "enfants": [
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "comptabilite"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "ref": "exercice"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "exercice"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "DateCloture",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "1",
+                      "maxOccurs": "unbounded",
+                      "ref": "journal"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "journal"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "JournalCode",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "JournalLib",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "0",
+                      "maxOccurs": "unbounded",
+                      "ref": "ecriture"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "ecriture"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureNum",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureDate",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureLib",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "PieceRef",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "PieceDate",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureLet",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "DateLet",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "ValidDate",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "2",
+                      "maxOccurs": "unbounded",
+                      "ref": "ligne"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "ligne"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "CompteNum",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "NumCompteFormat"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "CompteLib",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "choice",
+                    "attributs": {
+                      "minOccurs": "0",
+                      "maxOccurs": "1"
+                    },
+                    "enfants": [
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompAuxNum",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompteAuxNum",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      }
+                    ]
+                  },
+                  {
+                    "noeud": "choice",
+                    "attributs": {
+                      "minOccurs": "0",
+                      "maxOccurs": "1"
+                    },
+                    "enfants": [
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompAuxLib",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompteAuxLib",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      }
+                    ]
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "Montantdevise",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "Idevise",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "choice",
+                    "attributs": {
+                      "minOccurs": "1",
+                      "maxOccurs": "1"
+                    },
+                    "enfants": [
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "Debit",
+                          "minOccurs": "1",
+                          "maxOccurs": "1",
+                          "type": "xs:float"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "Credit",
+                          "minOccurs": "1",
+                          "maxOccurs": "1",
+                          "type": "xs:float"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "sequence",
+                        "attributs": {
+                          "minOccurs": "1",
+                          "maxOccurs": "1"
+                        },
+                        "enfants": [
+                          {
+                            "noeud": "element",
+                            "attributs": {
+                              "name": "Montant",
+                              "minOccurs": "1",
+                              "maxOccurs": "1",
+                              "type": "xs:float"
+                            },
+                            "enfants": []
+                          },
+                          {
+                            "noeud": "element",
+                            "attributs": {
+                              "name": "Sens",
+                              "minOccurs": "1",
+                              "maxOccurs": "1",
+                              "type": "SensFormat"
+                            },
+                            "enfants": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "noeud": "any",
+                    "attributs": {
+                      "processContents": "lax",
+                      "minOccurs": "0",
+                      "maxOccurs": "unbounded"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "simpleType",
+        "attributs": {
+          "name": "UnionDate"
+        },
+        "enfants": [
+          {
+            "noeud": "union",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "simpleType",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "restriction",
+                    "attributs": {
+                      "base": "xs:date"
+                    },
+                    "enfants": []
+                  }
+                ]
+              },
+              {
+                "noeud": "simpleType",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "restriction",
+                    "attributs": {
+                      "base": "xs:dateTime"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "simpleType",
+        "attributs": {
+          "name": "NumCompteFormat"
+        },
+        "enfants": [
+          {
+            "noeud": "restriction",
+            "attributs": {
+              "base": "xs:string"
+            },
+            "enfants": [
+              {
+                "noeud": "minLength",
+                "attributs": {
+                  "value": "3"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "pattern",
+                "attributs": {
+                  "value": "([0-9]{3}([0-9a-zA-Z]*))"
+                },
+                "enfants": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "simpleType",
+        "attributs": {
+          "name": "SensFormat"
+        },
+        "enfants": [
+          {
+            "noeud": "restriction",
+            "attributs": {
+              "base": "xs:string"
+            },
+            "enfants": [
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "d"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "D"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "c"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "C"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "-1"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "+1"
+                },
+                "enfants": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "formatA47A-I-VIII-3.xsd": {
+    "noeud": "schema",
+    "attributs": {},
+    "enfants": [
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "comptabilite"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "ref": "exercice"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "exercice"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "DateCloture",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "1",
+                      "maxOccurs": "unbounded",
+                      "ref": "journal"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "journal"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "JournalCode",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "JournalLib",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "0",
+                      "maxOccurs": "unbounded",
+                      "ref": "ecriture"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "ecriture"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureNum",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureDate",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureLib",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "PieceRef",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "PieceDate",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureLet",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "DateLet",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "ValidDate",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "2",
+                      "maxOccurs": "unbounded",
+                      "ref": "ligne"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "ligne"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "CompteNum",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "NumCompteFormat"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "CompteLib",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "choice",
+                    "attributs": {
+                      "minOccurs": "0",
+                      "maxOccurs": "1"
+                    },
+                    "enfants": [
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompAuxNum",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompteAuxNum",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      }
+                    ]
+                  },
+                  {
+                    "noeud": "choice",
+                    "attributs": {
+                      "minOccurs": "0",
+                      "maxOccurs": "1"
+                    },
+                    "enfants": [
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompAuxLib",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompteAuxLib",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      }
+                    ]
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "Montantdevise",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "Idevise",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "choice",
+                    "attributs": {
+                      "minOccurs": "1",
+                      "maxOccurs": "1"
+                    },
+                    "enfants": [
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "Debit",
+                          "minOccurs": "1",
+                          "maxOccurs": "1",
+                          "type": "xs:float"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "Credit",
+                          "minOccurs": "1",
+                          "maxOccurs": "1",
+                          "type": "xs:float"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "sequence",
+                        "attributs": {
+                          "minOccurs": "1",
+                          "maxOccurs": "1"
+                        },
+                        "enfants": [
+                          {
+                            "noeud": "element",
+                            "attributs": {
+                              "name": "Montant",
+                              "minOccurs": "1",
+                              "maxOccurs": "1",
+                              "type": "xs:float"
+                            },
+                            "enfants": []
+                          },
+                          {
+                            "noeud": "element",
+                            "attributs": {
+                              "name": "Sens",
+                              "minOccurs": "1",
+                              "maxOccurs": "1",
+                              "type": "SensFormat"
+                            },
+                            "enfants": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "noeud": "any",
+                    "attributs": {
+                      "processContents": "lax",
+                      "minOccurs": "0",
+                      "maxOccurs": "unbounded"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "simpleType",
+        "attributs": {
+          "name": "UnionDate"
+        },
+        "enfants": [
+          {
+            "noeud": "union",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "simpleType",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "restriction",
+                    "attributs": {
+                      "base": "xs:date"
+                    },
+                    "enfants": []
+                  }
+                ]
+              },
+              {
+                "noeud": "simpleType",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "restriction",
+                    "attributs": {
+                      "base": "xs:dateTime"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "simpleType",
+        "attributs": {
+          "name": "NumCompteFormat"
+        },
+        "enfants": [
+          {
+            "noeud": "restriction",
+            "attributs": {
+              "base": "xs:string"
+            },
+            "enfants": [
+              {
+                "noeud": "minLength",
+                "attributs": {
+                  "value": "3"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "pattern",
+                "attributs": {
+                  "value": "([0-9]{3}([0-9a-zA-Z]*))"
+                },
+                "enfants": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "simpleType",
+        "attributs": {
+          "name": "SensFormat"
+        },
+        "enfants": [
+          {
+            "noeud": "restriction",
+            "attributs": {
+              "base": "xs:string"
+            },
+            "enfants": [
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "d"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "D"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "c"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "C"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "-1"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "+1"
+                },
+                "enfants": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "formatA47A-I-VIII-5.xsd": {
+    "noeud": "schema",
+    "attributs": {},
+    "enfants": [
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "comptabilite"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "ref": "exercice"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "exercice"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "DateCloture",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "1",
+                      "maxOccurs": "unbounded",
+                      "ref": "journal"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "journal"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "JournalCode",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "JournalLib",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "0",
+                      "maxOccurs": "unbounded",
+                      "ref": "ecriture"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "ecriture"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureNum",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureDate",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureLib",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "PieceRef",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "PieceDate",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureLet",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "DateLet",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "ValidDate",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "DateRglt",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "ModeRglt",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "NatOp",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "2",
+                      "maxOccurs": "unbounded",
+                      "ref": "ligne"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "ligne"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "CompteNum",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "NumCompteFormat"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "CompteLib",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "choice",
+                    "attributs": {
+                      "minOccurs": "0",
+                      "maxOccurs": "1"
+                    },
+                    "enfants": [
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompAuxNum",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompteAuxNum",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      }
+                    ]
+                  },
+                  {
+                    "noeud": "choice",
+                    "attributs": {
+                      "minOccurs": "0",
+                      "maxOccurs": "1"
+                    },
+                    "enfants": [
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompAuxLib",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompteAuxLib",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      }
+                    ]
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "Montantdevise",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "Idevise",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "choice",
+                    "attributs": {
+                      "minOccurs": "1",
+                      "maxOccurs": "1"
+                    },
+                    "enfants": [
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "Debit",
+                          "minOccurs": "1",
+                          "maxOccurs": "1",
+                          "type": "xs:float"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "Credit",
+                          "minOccurs": "1",
+                          "maxOccurs": "1",
+                          "type": "xs:float"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "sequence",
+                        "attributs": {
+                          "minOccurs": "1",
+                          "maxOccurs": "1"
+                        },
+                        "enfants": [
+                          {
+                            "noeud": "element",
+                            "attributs": {
+                              "name": "Montant",
+                              "minOccurs": "1",
+                              "maxOccurs": "1",
+                              "type": "xs:float"
+                            },
+                            "enfants": []
+                          },
+                          {
+                            "noeud": "element",
+                            "attributs": {
+                              "name": "Sens",
+                              "minOccurs": "1",
+                              "maxOccurs": "1",
+                              "type": "SensFormat"
+                            },
+                            "enfants": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "noeud": "any",
+                    "attributs": {
+                      "processContents": "lax",
+                      "minOccurs": "0",
+                      "maxOccurs": "unbounded"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "simpleType",
+        "attributs": {
+          "name": "UnionDate"
+        },
+        "enfants": [
+          {
+            "noeud": "union",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "simpleType",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "restriction",
+                    "attributs": {
+                      "base": "xs:date"
+                    },
+                    "enfants": []
+                  }
+                ]
+              },
+              {
+                "noeud": "simpleType",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "restriction",
+                    "attributs": {
+                      "base": "xs:dateTime"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "simpleType",
+        "attributs": {
+          "name": "NumCompteFormat"
+        },
+        "enfants": [
+          {
+            "noeud": "restriction",
+            "attributs": {
+              "base": "xs:string"
+            },
+            "enfants": [
+              {
+                "noeud": "minLength",
+                "attributs": {
+                  "value": "3"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "pattern",
+                "attributs": {
+                  "value": "([0-9]{3}([0-9a-zA-Z]*))"
+                },
+                "enfants": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "simpleType",
+        "attributs": {
+          "name": "SensFormat"
+        },
+        "enfants": [
+          {
+            "noeud": "restriction",
+            "attributs": {
+              "base": "xs:string"
+            },
+            "enfants": [
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "d"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "D"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "c"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "C"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "-1"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "+1"
+                },
+                "enfants": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "formatA47A-I-VIII-7.xsd": {
+    "noeud": "schema",
+    "attributs": {},
+    "enfants": [
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "comptabilite"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "ref": "exercice"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "exercice"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "DateCloture",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "1",
+                      "maxOccurs": "unbounded",
+                      "ref": "journal"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "journal"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "JournalCode",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "JournalLib",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "0",
+                      "maxOccurs": "unbounded",
+                      "ref": "ecriture"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "ecriture"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureNum",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureDate",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureLib",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "PieceRef",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "PieceDate",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "EcritureLet",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "DateLet",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "ValidDate",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "DateRglt",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "UnionDate"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "ModeRglt",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "NatOp",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "IdClient",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "minOccurs": "2",
+                      "maxOccurs": "unbounded",
+                      "ref": "ligne"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "element",
+        "attributs": {
+          "name": "ligne"
+        },
+        "enfants": [
+          {
+            "noeud": "complexType",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "sequence",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "CompteNum",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "NumCompteFormat"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "CompteLib",
+                      "minOccurs": "1",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "choice",
+                    "attributs": {
+                      "minOccurs": "0",
+                      "maxOccurs": "1"
+                    },
+                    "enfants": [
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompAuxNum",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompteAuxNum",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      }
+                    ]
+                  },
+                  {
+                    "noeud": "choice",
+                    "attributs": {
+                      "minOccurs": "0",
+                      "maxOccurs": "1"
+                    },
+                    "enfants": [
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompAuxLib",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "CompteAuxLib",
+                          "minOccurs": "0",
+                          "maxOccurs": "1",
+                          "type": "xs:string"
+                        },
+                        "enfants": []
+                      }
+                    ]
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "Montantdevise",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "element",
+                    "attributs": {
+                      "name": "Idevise",
+                      "minOccurs": "0",
+                      "maxOccurs": "1",
+                      "type": "xs:string"
+                    },
+                    "enfants": []
+                  },
+                  {
+                    "noeud": "choice",
+                    "attributs": {
+                      "minOccurs": "1",
+                      "maxOccurs": "1"
+                    },
+                    "enfants": [
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "Debit",
+                          "minOccurs": "1",
+                          "maxOccurs": "1",
+                          "type": "xs:float"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "element",
+                        "attributs": {
+                          "name": "Credit",
+                          "minOccurs": "1",
+                          "maxOccurs": "1",
+                          "type": "xs:float"
+                        },
+                        "enfants": []
+                      },
+                      {
+                        "noeud": "sequence",
+                        "attributs": {
+                          "minOccurs": "1",
+                          "maxOccurs": "1"
+                        },
+                        "enfants": [
+                          {
+                            "noeud": "element",
+                            "attributs": {
+                              "name": "Montant",
+                              "minOccurs": "1",
+                              "maxOccurs": "1",
+                              "type": "xs:float"
+                            },
+                            "enfants": []
+                          },
+                          {
+                            "noeud": "element",
+                            "attributs": {
+                              "name": "Sens",
+                              "minOccurs": "1",
+                              "maxOccurs": "1",
+                              "type": "SensFormat"
+                            },
+                            "enfants": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "noeud": "any",
+                    "attributs": {
+                      "processContents": "lax",
+                      "minOccurs": "0",
+                      "maxOccurs": "unbounded"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "simpleType",
+        "attributs": {
+          "name": "UnionDate"
+        },
+        "enfants": [
+          {
+            "noeud": "union",
+            "attributs": {},
+            "enfants": [
+              {
+                "noeud": "simpleType",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "restriction",
+                    "attributs": {
+                      "base": "xs:date"
+                    },
+                    "enfants": []
+                  }
+                ]
+              },
+              {
+                "noeud": "simpleType",
+                "attributs": {},
+                "enfants": [
+                  {
+                    "noeud": "restriction",
+                    "attributs": {
+                      "base": "xs:dateTime"
+                    },
+                    "enfants": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "simpleType",
+        "attributs": {
+          "name": "NumCompteFormat"
+        },
+        "enfants": [
+          {
+            "noeud": "restriction",
+            "attributs": {
+              "base": "xs:string"
+            },
+            "enfants": [
+              {
+                "noeud": "minLength",
+                "attributs": {
+                  "value": "3"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "pattern",
+                "attributs": {
+                  "value": "([0-9]{3}([0-9a-zA-Z]*))"
+                },
+                "enfants": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "noeud": "simpleType",
+        "attributs": {
+          "name": "SensFormat"
+        },
+        "enfants": [
+          {
+            "noeud": "restriction",
+            "attributs": {
+              "base": "xs:string"
+            },
+            "enfants": [
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "d"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "D"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "c"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "C"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "-1"
+                },
+                "enfants": []
+              },
+              {
+                "noeud": "enumeration",
+                "attributs": {
+                  "value": "+1"
+                },
+                "enfants": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

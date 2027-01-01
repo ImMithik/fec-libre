@@ -1,0 +1,2 @@
+https://raw.githubusercontent.com/rust-windowing/android-ndk-rs/HEAD/LICENSE-MIT
+https://raw.githubusercontent.com/rust-windowing/android-ndk-rs/HEAD/LICENSE-APACHE

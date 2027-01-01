@@ -1,0 +1,31 @@
+FEC Libre - version 0.4.1 - projet indépendant porté par BSSAS
+Contact : bernard.simeon.mt@gmail.com
+
+Origine des règles adaptées : Test Compta Demat.
+Copyright (C) 2014 Direction Generale des Finances Publiques
+Révision analysée : 1563a42a260e754a7543b2ee178d4300d1582db5.
+Source historique : https://github.com/DGFiP/Test-Compta-Demat
+Copies récupérées : DISIC/Test-Compta-Demat, vcabaret/Test-Compta-Demat,
+compta-demat/Test-Compta-Demat sur GitHub.
+
+Modifications depuis décembre 2026 : portage Rust, moteur local, interface
+native, rapports structurés, tests et documentation. Développement réalisé
+avec l'assistance d'OpenAI Codex. L'interface utilise egui/eframe.
+
+Le logiciel adapté est distribué sous licence CeCILL 2.1 ; voir LICENSE
+(anglais) et LICENSE.fr.txt (français, copie conservée de l'amont).
+Le logiciel est fourni avec une garantie limitée et une responsabilité
+limitée selon les articles 8 et 9. Conserver cette notice et fournir l'accès
+effectif aux sources correspondantes selon les modalités de la licence.
+Les dépendances tierces conservent leurs licences : third-party-licenses/.
+Police Inter : assets/fonts/OFL.txt. Cargo.lock fixe les dépendances.
+
+FEC Libre n'est ni agréé ni validé par la DGFiP et n'est pas son logiciel
+officiel. Il ne constitue pas une attestation de conformité fiscale.
+Les comparaisons ciblées sont documentées ; elles ne démontrent pas une
+équivalence universelle avec le programme historique.
+
+0.3.0 : lecture XML, quatre XSD historiques embarqués sans modification,
+validation Uppsala (BSD-2-Clause), comparaisons XSD.
+0.4.0 : équilibre par écriture, chronologie et lettrage.
+0.4.1 : contrôles de contenu XML et comparaison avec les scripts historiques.

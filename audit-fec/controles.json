@@ -1,0 +1,416 @@
+[
+  {
+    "id": "F01",
+    "famille": "Entrée",
+    "source": "init.pl:403",
+    "statut": "Actif",
+    "observation": "Nom du fichier : extraction du préfixe SIREN et de la clôture 20xx ; expression non ancrée en fin, préfixe pas limité à neuf chiffres.",
+    "tests_a_prevoir": "123456789FEC20241231.txt reconnu ; nom sans FEC rejeté ; préfixe ABC, suffixe supplémentaire et date 20241339 à caractériser.",
+    "portage": "Remplacer par un parseur explicite ; durcissement séparé de la compatibilité."
+  },
+  {
+    "id": "F02",
+    "famille": "Entrée",
+    "source": "init.pl:591",
+    "statut": "Actif",
+    "observation": "Détecte tabulation puis barre verticale à partir de neuf champs ; virgule et point-virgule seulement avant 2013.",
+    "tests_a_prevoir": "Tabulation/barre verticale reconnues ; point-virgule refusé en 2013, accepté en 2012 si neuf champs ; mélange des séparateurs à caractériser.",
+    "portage": "Conserver le choix de période et les diagnostics ; éviter les heuristiques ambiguës."
+  },
+  {
+    "id": "F03",
+    "famille": "Entrée",
+    "source": "alto2_fonctions.pl:655",
+    "statut": "Normalisation",
+    "observation": "Détection CRLF, CR ou LF dans les 4096 premiers octets.",
+    "tests_a_prevoir": "Même FEC avec les trois fins de ligne et sans retour final ; ligne de plus de 4096 octets ; fins mixtes.",
+    "portage": "Lecture en flux avec numéros de ligne stables."
+  },
+  {
+    "id": "F04",
+    "famille": "Entrée",
+    "source": "trt_entete.pl:84",
+    "statut": "Normalisation",
+    "observation": "Retire BOM UTF-8 et octets NUL dans l’en-tête ; nettoyage des espaces et des caractères du nom de colonne.",
+    "tests_a_prevoir": "En-tête avec/sans BOM ; accents ; espaces ; NUL ; octets non décodables.",
+    "portage": "Définir explicitement encodages acceptés et transformations ; ne pas assimiler retrait NUL à prise en charge UTF-16."
+  },
+  {
+    "id": "F05",
+    "famille": "En-tête",
+    "source": "trt_entete.pl:116",
+    "statut": "Actif",
+    "observation": "Association insensible à la casse des noms FEC aux noms internes via fmt_arrete, indépendamment de leur position.",
+    "tests_a_prevoir": "Nom canonique, minuscules, colonne déplacée, nom inconnu ; collisions après nettoyage.",
+    "portage": "Table de champs déclarative ; contrôle strict de l’ordre à traiter comme ajout."
+  },
+  {
+    "id": "F06",
+    "famille": "En-tête",
+    "source": "trt_entete.pl:97",
+    "statut": "Normalisation",
+    "observation": "Un séparateur terminal ajoute la colonne fictive ZFICTIFZ.",
+    "tests_a_prevoir": "Séparateur final présent dans toutes les lignes ou seulement dans l’en-tête ; dernier champ vide réel.",
+    "portage": "Préserver les champs terminaux sans colonne fictive interne."
+  },
+  {
+    "id": "F07",
+    "famille": "Profils",
+    "source": "trt_txt.pl:320",
+    "statut": "Actif",
+    "observation": "Quatre profils BIC, COM, BAT, BNCT ; types et obligations extraits des fichiers SQL.",
+    "tests_a_prevoir": "Un fichier de référence par profil ; retrait individuel de chaque colonne ; comparaison des profils.",
+    "portage": "Remplacer la lecture de SQL par des schémas Rust explicites ; voir champs-profils.csv."
+  },
+  {
+    "id": "F08",
+    "famille": "En-tête",
+    "source": "trt_txt.pl:394",
+    "statut": "Erreur O",
+    "observation": "Colonne SQL NOT NULL sans DEFAULT absente : diagnostic O.",
+    "tests_a_prevoir": "Retirer EcritureNum, EcritureDate, CompteNum, CompteLib, EcritureLib, Debit ou Credit : O attendu.",
+    "portage": "Séparer présence de colonne et valeur obligatoire."
+  },
+  {
+    "id": "F09",
+    "famille": "En-tête",
+    "source": "trt_txt.pl:1206",
+    "statut": "Verdict",
+    "observation": "Depuis 2013, le bilan de colonnes intervient aussi dans le verdict, même pour des colonnes SQL non NOT NULL.",
+    "tests_a_prevoir": "Retirer CompAuxNum vide ; croiser colonne absente, E/O et V pour les huit combinaisons.",
+    "portage": "Ne pas limiter les colonnes requises aux contraintes NOT NULL ; caractériser le calcul de rang du bilan."
+  },
+  {
+    "id": "F10",
+    "famille": "En-tête",
+    "source": "trt_txt.pl:440",
+    "statut": "Information S",
+    "observation": "Détection des colonnes supplémentaires ; traitement de mapping distinct du contrôle fiscal.",
+    "tests_a_prevoir": "Ajouter une colonne texte, numérique et vide ; s’assurer qu’une colonne supplémentaire ne produit pas seule E/O.",
+    "portage": "Conserver l’information sans imposer une interface de mapping."
+  },
+  {
+    "id": "F11",
+    "famille": "En-tête",
+    "source": "trt_txt.pl:552",
+    "statut": "Actif conditionnel",
+    "observation": "Détection de collisions dans le mapping interactif ; pas une garantie générale de détection de tous les doublons d’en-tête.",
+    "tests_a_prevoir": "Doublons exacts, casse différente, noms internes réservés, collisions après normalisation.",
+    "portage": "Ajouter un diagnostic systématique de doublon et documenter la différence."
+  },
+  {
+    "id": "F12",
+    "famille": "Structure",
+    "source": "trt_txt.pl:654",
+    "statut": "Erreur E",
+    "observation": "Fichier sans ligne de données (au plus une ligne comptée).",
+    "tests_a_prevoir": "Zéro octet ; en-tête seul ; en-tête et deux écritures.",
+    "portage": "Rejeter les fichiers sans données avec un message unique."
+  },
+  {
+    "id": "F13",
+    "famille": "Structure",
+    "source": "trt_txt.pl:704",
+    "statut": "Erreur E",
+    "observation": "Une ligne découpée en un seul champ est qualifiée de vide et ignorée après journalisation.",
+    "tests_a_prevoir": "Ligne vide au milieu ; ligne non vide sans séparateur ; vérifier E dans le rapport malgré compteur local non incrémenté.",
+    "portage": "Distinguer ligne vide et ligne mal formée."
+  },
+  {
+    "id": "F14",
+    "famille": "Structure",
+    "source": "trt_txt.pl:716",
+    "statut": "Erreur E",
+    "observation": "Chaque ligne doit avoir autant de champs que l’en-tête.",
+    "tests_a_prevoir": "Une colonne en moins/en plus ; cellule terminale vide ; séparateur dans un libellé.",
+    "portage": "Comparer les nombres de champs sans perdre les cellules vides."
+  },
+  {
+    "id": "F15",
+    "famille": "Structure",
+    "source": "trt_txt.pl:670",
+    "statut": "Normalisation",
+    "observation": "Remplace espaces insécables, retire NUL et certains espaces autour des séparateurs.",
+    "tests_a_prevoir": "Libellé accentué, espace insécable UTF-8/latin, NUL, espaces significatifs internes.",
+    "portage": "Garder octets originaux et valeur normalisée distincts."
+  },
+  {
+    "id": "F16",
+    "famille": "Valeurs",
+    "source": "trt_txt.pl:790",
+    "statut": "Erreur E",
+    "observation": "Valeur vide d’un champ NOT NULL non numérique.",
+    "tests_a_prevoir": "EcritureNum et CompteLib vides ou espaces : E ; CompAuxLib vide : pas de E pour cette seule cause.",
+    "portage": "Validation par champ et profil."
+  },
+  {
+    "id": "F17",
+    "famille": "Valeurs",
+    "source": "trt_txt.pl:322",
+    "statut": "Erreur V",
+    "observation": "Depuis 2013 : valeurs requises additionnelles BIC/COM (journal, libellés, pièce, validation), BAT/BNCT (pièce et date de pièce). Certains champs sont déjà captés par E.",
+    "tests_a_prevoir": "Vider chaque champ ciblé ; clôture 2012/2013 ; vérifier E prioritaire si NOT NULL ; DateRglt et ModeRglt exclus de cette liste.",
+    "portage": "Conserver distinction E/V pour comparaison puis fournir un diagnostic uniforme côté utilisateur."
+  },
+  {
+    "id": "F18",
+    "famille": "Comptes",
+    "source": "trt_txt.pl:817",
+    "statut": "Alerte A",
+    "observation": "Le numéro de compte doit commencer par trois chiffres ; le suffixe est libre dans le contrôle texte.",
+    "tests_a_prevoir": "401 et 401ABC sans A ; AB1 et 40 avec A ; 401-ABC accepté par ce contrôle texte.",
+    "portage": "Comparer avec le XSD, plus contraignant ; ne pas confondre alerte et rejet."
+  },
+  {
+    "id": "F19",
+    "famille": "Montants",
+    "source": "trt_txt.pl:829",
+    "statut": "Normalisation",
+    "observation": "Tout champ numérique vide devient zéro, y compris les débits/crédits obligatoires.",
+    "tests_a_prevoir": "Débit vide/crédit positif ; les deux vides ; montant devise vide.",
+    "portage": "Représenter absence et zéro séparément avant décision de compatibilité."
+  },
+  {
+    "id": "F20",
+    "famille": "Montants",
+    "source": "trt_txt.pl:838",
+    "statut": "Erreur E",
+    "observation": "Le point décimal est refusé en fichier plat ; la virgule est convertie pour le calcul.",
+    "tests_a_prevoir": "12,34 sans E numérique ; 12.34 avec E ; 12 entier ; vérifier XML séparément.",
+    "portage": "Parseur décimal exact, politique selon format d’entrée."
+  },
+  {
+    "id": "F21",
+    "famille": "Montants",
+    "source": "trt_txt.pl:850",
+    "statut": "Erreur E",
+    "observation": "Refus des séparateurs de milliers et de plusieurs ponctuations/espaces détectés.",
+    "tests_a_prevoir": "1 234,56 ; 1.234,56 ; 1,234,56 ; 1234,56.",
+    "portage": "Tester espaces ordinaires et insécables après normalisation."
+  },
+  {
+    "id": "F22",
+    "famille": "Montants",
+    "source": "trt_txt.pl:864",
+    "statut": "Erreur E / tolérances",
+    "observation": "Expression numérique permissive : signes en tête/queue et notation scientifique ; double moins refusé.",
+    "tests_a_prevoir": "-12,34 ; 12,34- ; +12 ; 1E3 ; texte ABC ; signes multiples ++1 ; virgule seule.",
+    "portage": "Caractériser les acceptations anormales avant durcissement ; pas de flottants pour les montants Rust."
+  },
+  {
+    "id": "F23",
+    "famille": "Dates",
+    "source": "trt_txt.pl:926",
+    "statut": "Erreur E / tolérances",
+    "observation": "Dates vides ou composées de zéros/tirets/barres/points admises si non NOT NULL ; certaines valeurs vides sont par ailleurs signalées V.",
+    "tests_a_prevoir": "EcritureDate vide/zéro : E ; DateLet vide/zéro : toléré ; ValidDate vide en BIC 2013 : V.",
+    "portage": "Ne pas confondre format date et obligation de valeur."
+  },
+  {
+    "id": "F24",
+    "famille": "Dates",
+    "source": "trt_txt.pl:947",
+    "statut": "Erreur E / tolérances",
+    "observation": "Accepte année-mois-jour et jour-mois-année, séparateurs facultatifs/répétés et heure optionnelle.",
+    "tests_a_prevoir": "20241231 ; 31/12/2024 ; 2024-12-31 ; horodatage ; texte invalide.",
+    "portage": "Prévoir mode de comparaison historique et règle normative séparée."
+  },
+  {
+    "id": "F25",
+    "famille": "Dates",
+    "source": "trt_txt.pl:955",
+    "statut": "Erreur E partielle",
+    "observation": "Contrôle mois supérieur à 12 ou jour supérieur à 31 seulement pour les années 1900–2099 ; pas de calendrier complet dans cette branche.",
+    "tests_a_prevoir": "20241301 rejeté ; 20240230, 20240001, 20240100 acceptations à capturer ; 19000229/20000229.",
+    "portage": "Ajouter une vraie validation calendaire avec tests bissextiles, comme correction documentée."
+  },
+  {
+    "id": "F26",
+    "famille": "Dates",
+    "source": "trt_txt.pl:985",
+    "statut": "Alerte A",
+    "observation": "Année hors 1900–2099 détectée par une autre branche ; bornes jour/mois non revérifiées dans cette branche.",
+    "tests_a_prevoir": "18991231 et 21000101 : A ; dates hors période avec mois 13 à caractériser.",
+    "portage": "Éviter des bornes d’année arbitraires dans le moteur normatif sans justification."
+  },
+  {
+    "id": "F27",
+    "famille": "Débit/crédit",
+    "source": "trt_txt.pl:1014",
+    "statut": "Alerte A",
+    "observation": "Chaque ligne doit avoir exactement un côté non nul ; les deux nuls ou les deux non nuls produisent A.",
+    "tests_a_prevoir": "100/0 et 0/100 sans A ; 0/0 et 100/20 avec A ; montants négatifs.",
+    "portage": "Conserver gravité historique distincte des erreurs structurelles."
+  },
+  {
+    "id": "F28",
+    "famille": "Débit/crédit",
+    "source": "trt_entete.pl:145",
+    "statut": "Actif",
+    "observation": "Montant/Sens convertis en Debit/Credit : D ou +1 au débit, C ou -1 au crédit ; sens inconnu retourne une erreur.",
+    "tests_a_prevoir": "D,d,C,c,+1,-1 avec espaces ; sens X ou vide ; un seul des deux champs ; colonne en position zéro.",
+    "portage": "Conversion en mémoire, sans modifier le fichier ; traiter le défaut des indices strictement positifs."
+  },
+  {
+    "id": "F29",
+    "famille": "Totaux",
+    "source": "trt_txt.pl:1037",
+    "statut": "Information / contrôle désactivé",
+    "observation": "Calcule et affiche les cumuls arrondis ; alerte déséquilibre global commentée.",
+    "tests_a_prevoir": "Totaux égaux puis différents : pas d’alerte dédiée au déséquilibre ; 0,1+0,2, montants négatifs, grands nombres.",
+    "portage": "Calcul décimal exact ; équilibre global éventuel comme contrôle supplémentaire, non comme reproduction."
+  },
+  {
+    "id": "F30",
+    "famille": "XML",
+    "source": "init.pl:447",
+    "statut": "Actif",
+    "observation": "Détection XML par déclaration sur la première ligne ; recherche du schéma dans les 300 premiers octets.",
+    "tests_a_prevoir": "Déclaration avec/sans BOM ; espaces initiaux ; attribut schéma après 300 octets ; absent/inconnu.",
+    "portage": "Parser la structure XML sans limite arbitraire de 300 octets."
+  },
+  {
+    "id": "F31",
+    "famille": "XML",
+    "source": "init.pl:495",
+    "statut": "Erreur bloquante",
+    "observation": "Validation par xmllint et quatre schémas XSD embarqués avant conversion.",
+    "tests_a_prevoir": "Chaque schéma valide ; balise manquante, dupliquée ou déplacée ; XML mal formé ; schéma absent.",
+    "portage": "Préserver une vraie validation XSD ou prouver l’équivalence d’une implémentation Rust."
+  },
+  {
+    "id": "F32",
+    "famille": "XML",
+    "source": "formats_xsd.tar:1",
+    "statut": "Contraintes XSD",
+    "observation": "Hiérarchie comptabilite/exercice/journal/ecriture/ligne ; exactement un exercice, au moins un journal, au moins deux lignes par écriture ; ordre imposé par sequence.",
+    "tests_a_prevoir": "Zéro/deux exercices ; zéro journal ; journal sans écriture ; écriture avec une seule/deux lignes ; ordre inversé.",
+    "portage": "Tester chaque cardinalité extraite dans xsd-contraintes.json ; le journal vide passe le XSD mais pas nécessairement le traitement aval."
+  },
+  {
+    "id": "F33",
+    "famille": "XML",
+    "source": "formats_xsd.tar:1",
+    "statut": "Contraintes XSD",
+    "observation": "Colonnes et cardinalités diffèrent entre VII-1, VIII-3, VIII-5, VIII-7 ; types date/dateTime, compte et sens.",
+    "tests_a_prevoir": "Retirer chaque élément ; dates impossibles ; CompteNum 401-ABC ; les six sens autorisés et un sens interdit.",
+    "portage": "Ne pas déduire le XML des seules règles du fichier plat."
+  },
+  {
+    "id": "F34",
+    "famille": "XML",
+    "source": "formats_xsd.tar:1",
+    "statut": "Contraintes XSD",
+    "observation": "Choix Debit OU Credit OU paire Montant/Sens ; alias CompAux/CompteAux ; extensions xs:any lax ; montants xs:float.",
+    "tests_a_prevoir": "Les trois branches du choix ; Debit+Credit ; deux alias simultanés ; extension ; INF/NaN/scientifique à tester au XSD et en aval.",
+    "portage": "Les contraintes de groupe sont conservées dans l’extraction JSON."
+  },
+  {
+    "id": "F35",
+    "famille": "XML",
+    "source": "trt_xml.pl:257",
+    "statut": "Conversion",
+    "observation": "Mapping journal/écriture/ligne vers 18, 21 ou 22 colonnes ; informations héritées et remise à zéro des données de ligne.",
+    "tests_a_prevoir": "Deux journaux, deux écritures, plusieurs lignes ; données optionnelles présentes puis absentes ; BAT/BNCT.",
+    "portage": "Tester absence de fuite de valeurs entre lignes et propagation correcte des champs parents."
+  },
+  {
+    "id": "F36",
+    "famille": "XML",
+    "source": "trt_xml.pl:441",
+    "statut": "Conversion",
+    "observation": "Conversion Montant/Sens et adaptation point/virgule avant contrôle texte.",
+    "tests_a_prevoir": "Deux lignes XML 12.34 en D puis C, variantes +1/-1 ; comparer au fichier plat 12,34.",
+    "portage": "Régression dédiée à la correction XML de 2021."
+  },
+  {
+    "id": "F37",
+    "famille": "XML",
+    "source": "trt_xml.pl:634",
+    "statut": "Diagnostics X",
+    "observation": "Contrôles DS, NU, NC additionnels ; X n’est pas compté dans E/O/V du verdict principal.",
+    "tests_a_prevoir": "ModeRglt non date (mapping DS suspect), compte avec suffixe, nombre scientifique valide XSD ; mesurer X et verdict séparément.",
+    "portage": "Ne pas convertir automatiquement tout X en erreur bloquante sans décision."
+  },
+  {
+    "id": "F38",
+    "famille": "XML",
+    "source": "trt_xml.pl:553",
+    "statut": "Conversion / extensions",
+    "observation": "Collecte des champs supplémentaires ; mapping ne liste que CompteAuxNum/Lib alors que XSD accepte aussi CompAuxNum/Lib.",
+    "tests_a_prevoir": "Deux alias permis séparément ; extensions vides et répétées ; texte livré en fragments au parseur.",
+    "portage": "Vérifier perte/reclassement possible des alias et bonne concaténation des fragments."
+  },
+  {
+    "id": "F39",
+    "famille": "Rapport",
+    "source": "trt_txt.pl:1206",
+    "statut": "Verdict",
+    "observation": "Avant 2013 : E/O ; depuis 2013 : E/O, V et complétude du bilan ; A seul ne suffit pas à rejeter.",
+    "tests_a_prevoir": "Table de vérité de huit combinaisons ; A seul ; X seul ; périodes 2012/2013.",
+    "portage": "Verdict calculé dans le moteur, indépendant du PDF et des journaux."
+  },
+  {
+    "id": "F40",
+    "famille": "Rapport",
+    "source": "alto2_fonctions.pl:268",
+    "statut": "Agrégation",
+    "observation": "Regroupement des diagnostics et limitation autour de 50 000 répétitions par type.",
+    "tests_a_prevoir": "Erreur unique puis répétée ; 49 999/50 000/50 001 occurrences ; valeurs contenant deux-points et apostrophes.",
+    "portage": "Compteurs exacts, exemples bornés, codes stables et numéros de ligne structurés."
+  },
+  {
+    "id": "F41",
+    "famille": "Rapport",
+    "source": "trt_txt.pl:1341",
+    "statut": "Information",
+    "observation": "Rapport précisant la portée structurelle et l’absence d’attestation administrative.",
+    "tests_a_prevoir": "Version, profil, fichier, synthèse et avertissement présents ; accents et longs libellés.",
+    "portage": "Produire un résultat structuré puis JSON/texte/PDF sans attribuer notre version à la DGFiP."
+  },
+  {
+    "id": "F42",
+    "famille": "Hors moteur",
+    "source": "init.pl:298",
+    "statut": "Interface historique",
+    "observation": "Identifiant Alpage requis et normalisé ; anciens imports liés au mode alimentation ; choix de plan comptable transmis.",
+    "tests_a_prevoir": "Alpage vide/invalide ; vérifier que le moteur autonome n’en dépend pas ; tester profils réellement utilisés.",
+    "portage": "Ne pas porter Alpage/LDAP/PostgreSQL comme contraintes FEC ; inventaire du code alimentation hors périmètre."
+  },
+  {
+    "id": "F43",
+    "famille": "Ajout proposé",
+    "source": "trt_txt.pl:716",
+    "statut": "Non démontré / désactivé",
+    "observation": "Pas de contrôle général actif repéré pour ordre normatif des colonnes, chronologie, séquence continue ou doublons d’écritures ; contrôle mélange tabulation/barre commenté.",
+    "tests_a_prevoir": "Créer cas colonnes permutées, dates décroissantes, séquence trouée, lignes identiques et séparateurs mixtes.",
+    "portage": "Ne pas présenter ces contrôles comme repris de l’ancien outil ; définir leurs règles et exceptions séparément."
+  },
+  {
+    "id": "F44",
+    "famille": "Ajout proposé",
+    "source": "init.pl:327",
+    "statut": "Fiabilité",
+    "observation": "Copie historique peut être réutilisée sur seule égalité de taille au-delà de 1 Mo ; adaptations en place dans le répertoire de travail.",
+    "tests_a_prevoir": "Deux fichiers différents de même nom et taille ; source en lecture seule ; deux analyses simultanées ; chemins accentués.",
+    "portage": "Lecture seule de l’entrée, espace de travail isolé et résultat rattaché au bon contenu."
+  },
+  {
+    "id": "F45",
+    "famille": "Ajout proposé",
+    "source": "init.pl:540",
+    "statut": "Robustesse XML",
+    "observation": "Résolution de schémas et parsing à isoler dans la future version locale.",
+    "tests_a_prevoir": "Schéma distant, DTD/entité externe, XML profond et trop gros : arrêt maîtrisé sans accès réseau ni lecture de fichiers externes.",
+    "portage": "Schémas locaux autorisés seulement ; budgets de ressources et erreurs explicites."
+  },
+  {
+    "id": "F46",
+    "famille": "Ajout proposé",
+    "source": "trt_txt.pl:552",
+    "statut": "Multiplateforme",
+    "observation": "Objectif Rust commun aux trois systèmes, sans dépendance d’exécution au shell ou à Tk.",
+    "tests_a_prevoir": "Même corpus sous macOS ARM/Intel, Windows et Linux ; chemins Unicode ; gros fichier ; annulation ; disque plein.",
+    "portage": "Moteur sans interface, lecture en flux, diagnostics identiques entre systèmes."
+  }
+]

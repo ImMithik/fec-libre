@@ -1,0 +1,2 @@
+https://raw.githubusercontent.com/aclysma/profiling/HEAD/LICENSE-MIT
+https://raw.githubusercontent.com/aclysma/profiling/HEAD/LICENSE-APACHE

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "txt_reference",
+    "file": "txt_reference/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": null,
+    "exit_code": 0
+  },
+  {
+    "id": "txt_tab",
+    "file": "txt_tab/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": null,
+    "exit_code": 0
+  },
+  {
+    "id": "txt_crlf",
+    "file": "txt_crlf/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": null,
+    "exit_code": 0
+  },
+  {
+    "id": "txt_cr",
+    "file": "txt_cr/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": null,
+    "exit_code": 0
+  },
+  {
+    "id": "txt_bom",
+    "file": "txt_bom/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": null,
+    "exit_code": 0
+  },
+  {
+    "id": "txt_vide",
+    "file": "txt_vide/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "FILE_EMPTY",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_entete_seule",
+    "file": "txt_entete_seule/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "NO_DATA",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_point_decimal",
+    "file": "txt_point_decimal/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "AMOUNT_INVALID",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_milliers",
+    "file": "txt_milliers/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "AMOUNT_INVALID",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_nombre_invalide",
+    "file": "txt_nombre_invalide/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "AMOUNT_INVALID",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_date_impossible",
+    "file": "txt_date_impossible/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "DATE_INVALID",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_mois_zero",
+    "file": "txt_mois_zero/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "DATE_INVALID",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_mois_13",
+    "file": "txt_mois_13/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "DATE_INVALID",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_annee_2100",
+    "file": "txt_annee_2100/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "ENTRY_DATE_MISMATCH",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_compte_court",
+    "file": "txt_compte_court/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "ACCOUNT_PREFIX",
+    "exit_code": 0
+  },
+  {
+    "id": "txt_double_montant",
+    "file": "txt_double_montant/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "DEBIT_CREDIT",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_montants_nuls",
+    "file": "txt_montants_nuls/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "ENTRY_UNBALANCED",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_desequilibre",
+    "file": "txt_desequilibre/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "ENTRY_UNBALANCED",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_valeur_requise_vide",
+    "file": "txt_valeur_requise_vide/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "VALUE_REQUIRED",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_validdate_vide",
+    "file": "txt_validdate_vide/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "VALUE_REQUIRED",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_ligne_courte",
+    "file": "txt_ligne_courte/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "COLUMN_COUNT",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_colonne_absente",
+    "file": "txt_colonne_absente/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "COLUMN_MISSING",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_colonne_optionnelle_absente",
+    "file": "txt_colonne_optionnelle_absente/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "COLUMN_MISSING",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_permutation",
+    "file": "txt_permutation/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "COLUMN_ORDER",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_doublon_entete",
+    "file": "txt_doublon_entete/123456789FEC20241231.txt",
+    "profile": "BIC",
+    "diagnostic": "HEADER_DUPLICATE",
+    "exit_code": 1
+  },
+  {
+    "id": "txt_reference_com",
+    "file": "txt_reference_com/123456789FEC20241231.txt",
+    "profile": "COM",
+    "diagnostic": null,
+    "exit_code": 0
+  },
+  {
+    "id": "txt_reference_bat",
+    "file": "txt_reference_bat/123456789FEC20241231.txt",
+    "profile": "BAT",
+    "diagnostic": null,
+    "exit_code": 0
+  },
+  {
+    "id": "txt_reference_bnct",
+    "file": "txt_reference_bnct/123456789FEC20241231.txt",
+    "profile": "BNCT",
+    "diagnostic": null,
+    "exit_code": 0
+  },
+  {
+    "id": "xml_formatA47A-I-VII-1_valide",
+    "file": "xml_formatA47A-I-VII-1_valide.xml",
+    "profile": "BIC",
+    "diagnostic": null,
+    "exit_code": 0
+  },
+  {
+    "id": "xml_formatA47A-I-VII-1_une_ligne",
+    "file": "xml_formatA47A-I-VII-1_une_ligne.xml",
+    "profile": "BIC",
+    "diagnostic": "XML_SCHEMA",
+    "exit_code": 1
+  },
+  {
+    "id": "xml_formatA47A-I-VII-1_date_impossible",
+    "file": "xml_formatA47A-I-VII-1_date_impossible.xml",
+    "profile": "BIC",
+    "diagnostic": "XML_SCHEMA",
+    "exit_code": 1
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-3_valide",
+    "file": "xml_formatA47A-I-VIII-3_valide.xml",
+    "profile": "COM",
+    "diagnostic": null,
+    "exit_code": 0
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-3_une_ligne",
+    "file": "xml_formatA47A-I-VIII-3_une_ligne.xml",
+    "profile": "COM",
+    "diagnostic": "XML_SCHEMA",
+    "exit_code": 1
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-3_date_impossible",
+    "file": "xml_formatA47A-I-VIII-3_date_impossible.xml",
+    "profile": "COM",
+    "diagnostic": "XML_SCHEMA",
+    "exit_code": 1
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-5_valide",
+    "file": "xml_formatA47A-I-VIII-5_valide.xml",
+    "profile": "BAT",
+    "diagnostic": null,
+    "exit_code": 0
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-5_une_ligne",
+    "file": "xml_formatA47A-I-VIII-5_une_ligne.xml",
+    "profile": "BAT",
+    "diagnostic": "XML_SCHEMA",
+    "exit_code": 1
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-5_date_impossible",
+    "file": "xml_formatA47A-I-VIII-5_date_impossible.xml",
+    "profile": "BAT",
+    "diagnostic": "XML_SCHEMA",
+    "exit_code": 1
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-7_valide",
+    "file": "xml_formatA47A-I-VIII-7_valide.xml",
+    "profile": "BNCT",
+    "diagnostic": null,
+    "exit_code": 0
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-7_une_ligne",
+    "file": "xml_formatA47A-I-VIII-7_une_ligne.xml",
+    "profile": "BNCT",
+    "diagnostic": "XML_SCHEMA",
+    "exit_code": 1
+  },
+  {
+    "id": "xml_formatA47A-I-VIII-7_date_impossible",
+    "file": "xml_formatA47A-I-VIII-7_date_impossible.xml",
+    "profile": "BNCT",
+    "diagnostic": "XML_SCHEMA",
+    "exit_code": 1
+  }
+]

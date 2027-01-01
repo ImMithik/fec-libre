@@ -34,7 +34,7 @@ Le [catalogue des règles](fec-rs/docs/REGLES.md) et la [synthèse de validation
 | Windows x86_64 | Exécutables construits ; 10 cas CLI sous Wine ; interface non validée sur Windows natif |
 | Linux x86_64 | 81 tests et 136 comparaisons en conteneur Debian 12 ; démarrage graphique sous Xvfb, interactions à valider sur bureau réel |
 
-Les paquets sont non signés pour Windows, et signés ad hoc sans notarisation pour macOS. Le workflow GitHub prévoit des tests sur les trois systèmes ; sa présence ne signifie pas qu’un premier passage distant a réussi.
+Les paquets sont non signés pour Windows, et signés ad hoc sans notarisation pour macOS. Les résultats des tests et compilations sur les trois systèmes sont consultables dans [GitHub Actions](https://github.com/ImMithik/fec-libre/actions/workflows/rust.yml). Ces tests automatisés ne remplacent pas une recette manuelle de l’interface.
 
 ## Vérifier et contribuer
 

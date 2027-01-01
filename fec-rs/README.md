@@ -20,7 +20,7 @@ cargo run --locked --features desktop --bin fec-libre-gui
 cargo build --locked --release --features desktop
 ```
 
-Windows produit `target/release/fec-libre-gui.exe`, les autres systèmes `target/release/fec-libre-gui`. Sous Linux, une session graphique X11 ou Wayland avec OpenGL et un portail de sélection de fichiers (xdg-desktop-portal et son backend) est nécessaire. Le workflow GitHub Actions compile et teste les trois systèmes et conserve leurs exécutables. Son exécution distante reste à effectuer.
+Windows produit `target/release/fec-libre-gui.exe`, les autres systèmes `target/release/fec-libre-gui`. Sous Linux, une session graphique X11 ou Wayland avec OpenGL et un portail de sélection de fichiers (xdg-desktop-portal et son backend) est nécessaire. Le workflow GitHub Actions compile et teste les trois systèmes et conserve leurs exécutables. Les résultats sont consultables dans [GitHub Actions](https://github.com/ImMithik/fec-libre/actions/workflows/rust.yml). Les essais automatisés ne remplacent pas une recette manuelle complète de l’interface.
 
 Pour assembler l’application Mac après compilation : `python3 scripts/package_macos.py`. L’application locale est signée ad hoc, sans notarisation Apple.
 

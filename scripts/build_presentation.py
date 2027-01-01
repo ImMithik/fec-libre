@@ -29,10 +29,19 @@ styles={
  'cell':ParagraphStyle('Cell',fontName=regular,fontSize=8.4,leading=11.3,textColor=navy),
 }
 def rich(s):
- s=html.escape(s.replace('—','-').replace('–','-'))
- s=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s)
- s=re.sub(r'https://[^\s]+',lambda m:'<link href="'+m[0]+'" color="#284EA2">'+('Page officielle Test Compta Demat' if 'economie.gouv' in m[0] else 'Documentation DINUM')+'</link>',s)
- return s
+ s=s.replace('—','-').replace('–','-')
+ def plain(value):
+  return re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',html.escape(value))
+ pattern=r'\[([^\]]+)\]\((https://[^)]+)\)|(https://[^\s]+)'
+ parts=[];pos=0
+ for m in re.finditer(pattern,s):
+  parts.append(plain(s[pos:m.start()]))
+  url=m.group(2) or m.group(3)
+  label=m.group(1) or ('Page officielle Test Compta Demat' if 'economie.gouv' in url else 'Documentation DINUM' if 'code.gouv.fr' in url else url)
+  parts.append('<link href="'+html.escape(url,quote=True)+'" color="#284EA2">'+plain(label)+'</link>')
+  pos=m.end()
+ parts.append(plain(s[pos:]))
+ return ''.join(parts)
 story=[]
 def para(s,kind='body'):return Paragraph(rich(s),styles[kind])
 for page,section in enumerate((ROOT/'docs/dgfip/PRESENTATION.md').read_text().split('\n---\n')):

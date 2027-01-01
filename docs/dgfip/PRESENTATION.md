@@ -16,6 +16,8 @@ Le projet s’appuie sur l’étude des sources historiques de Test Compta Demat
 
 FEC Libre n’est pas un logiciel officiel, agréé ou validé par la DGFiP. Il ne délivre pas d’attestation de conformité fiscale.
 
+[Dépôt public et documentation](https://github.com/ImMithik/fec-libre) · [Téléchargements de la version 0.4.1](https://github.com/ImMithik/fec-libre/releases/tag/v0.4.1)
+
 ---
 
 ## 1. Utilisation et périmètre
@@ -47,6 +49,8 @@ Pas d’export PDF depuis l’application, pas de prise en charge des exercices 
 
 **81 tests Rust** réussis sur le Mac de développement et dans un conteneur Linux Debian 12 x86_64 : interface et fonctions internes, moteur texte, commande, XML et cohérence comptable. **120 comparaisons XSD** réussies entre Uppsala et xmllint. Ces nombres décrivent des essais précis ; ils ne constituent pas une certification.
 
+Les tests automatisés et les compilations ont également réussi sur les machines Windows, macOS et Linux de GitHub Actions. [Consulter les résultats](https://github.com/ImMithik/fec-libre/actions/runs/53118069611). La CI Windows utilise MSVC ; l’archive publiée utilise GNU/MinGW et ses vérifications de distribution décrites ci-dessous.
+
 ### Comparaison historique : 94 verdicts identiques sur 96
 
 Le corpus contient 96 XML fictifs, soit 24 par profil. Les verdicts acceptation/rejet concordent pour 94 fichiers. Les deux différences sont BIC_desequilibre et COM_desequilibre : le contrôle supplémentaire d’équilibre par écriture rejette ces fichiers dans FEC Libre alors que le moteur historique les accepte.
@@ -71,7 +75,7 @@ Les 146 comparaisons de distribution portent sur les rapports complets et les co
 
 ### Une base consultable et vérifiable
 
-La publication préparée comprend le code Rust, Cargo.lock, les tests fictifs, les scripts de construction et de comparaison, les résultats synthétiques, l’inventaire historique et les notices de licence. Les sauvegardes volumineuses et les journaux contenant des chemins locaux sont exclus du dépôt public.
+Le dépôt public comprend le code Rust, Cargo.lock, les tests fictifs, les scripts de construction et de comparaison, les résultats synthétiques, l’inventaire historique et les notices de licence. Les sauvegardes volumineuses et les journaux contenant des chemins locaux sont exclus du dépôt public.
 
 Le projet est distribué sous CeCILL 2.1 ; les attributions DGFiP sont conservées. Les dépendances gardent leurs propres licences, regroupées avec les sources ; la police Inter est sous OFL. Le développement a été réalisé avec l’assistance d’OpenAI Codex. Les sources correspondantes doivent accompagner les modalités de diffusion des exécutables.
 
@@ -94,5 +98,43 @@ Page officielle Test Compta Demat : https://www.economie.gouv.fr/dgfip/outil-de-
 Documentation DINUM sur les logiciels libres : https://code.gouv.fr/documentation/
 
 Ces pages ont été consultées le 1er janvier 2027. Leur mention ne vaut pas soutien au projet.
+
+**Contact : BSSAS — bernard.simeon.mt@gmail.com**
+
+---
+
+## 4. Accès public et téléchargements
+
+Le dépôt et les archives sont accessibles sans compte GitHub. Aucun compilateur Rust n’est nécessaire pour utiliser les exécutables.
+
+[Dépôt public : github.com/ImMithik/fec-libre](https://github.com/ImMithik/fec-libre)
+
+[Page de la release 0.4.1 et instructions d’installation](https://github.com/ImMithik/fec-libre/releases/tag/v0.4.1)
+
+### Télécharger l’application
+
+[Mac - Intel et Apple Silicon - archive ZIP](https://github.com/ImMithik/fec-libre/releases/download/v0.4.1/FEC-Libre-0.4.1-mac-universel.zip)
+
+macOS 11 ou ultérieur. Décompresser, déplacer FEC Libre.app dans Applications, puis ouvrir.
+
+[Windows - Intel/AMD 64 bits - archive ZIP](https://github.com/ImMithik/fec-libre/releases/download/v0.4.1/FEC-Libre-0.4.1-windows-x86_64.zip)
+
+Windows 10/11 x64. Décompresser toute l’archive, puis ouvrir FEC-Libre.exe.
+
+[Linux - Intel/AMD 64 bits - archive tar.gz](https://github.com/ImMithik/fec-libre/releases/download/v0.4.1/FEC-Libre-0.4.1-linux-x86_64.tar.gz)
+
+Linux avec glibc 2.36 ou ultérieure, X11/Wayland, OpenGL et un portail de sélection de fichiers. Extraire puis lancer ./FEC-Libre. Les dépendances sont précisées dans LISEZ-MOI.txt.
+
+### Sources et intégrité
+
+[Sources complètes de la version 0.4.1](https://github.com/ImMithik/fec-libre/releases/download/v0.4.1/FEC-Libre-0.4.1-sources.zip)
+
+[Empreintes SHA-256 des quatre archives](https://github.com/ImMithik/fec-libre/releases/download/v0.4.1/FEC-Libre-0.4.1-SHA256SUMS.txt)
+
+Les licences et notices sont incluses. Les liens de téléchargement publics et les empreintes des fichiers publiés ont été vérifiés.
+
+### Statut de distribution
+
+Application Windows non signée ; application Mac signée ad hoc, non notarisée par Apple. Des avertissements de sécurité peuvent apparaître. La signature éditeur et la notarisation restent à mettre en place. Les essais automatisés ne remplacent pas une recette manuelle complète, notamment sous Windows.
 
 **Contact : BSSAS — bernard.simeon.mt@gmail.com**
